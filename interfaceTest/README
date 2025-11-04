@@ -1,0 +1,9 @@
+- Interface giống như mẫu đơn đăng ký: ai điền vào thì phải làm đúng những gì mẫu yêu cầu.
+
+- Khi cần đa kế thừa
+Java không cho phép một lớp kế thừa nhiều lớp cha, nhưng có thể implement nhiều interface.
+
+class Robot implements Runnable, Chargeable, Speakable { ... }
+
+- Khi muốn tách biệt phần thiết kế và phần triển khai
+Interface giống như hợp đồng: lớp nào ký hợp đồng thì phải thực hiện đầy đủ các phương thức.

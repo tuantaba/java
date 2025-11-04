@@ -1,0 +1,6 @@
+- Bạn không thể tạo đối tượng từ abstract class vì nó chưa hoàn chỉnh. -> Điều này giúp bạn bảo vệ logic thiết kế, chỉ cho phép tạo từ lớp con đã hoàn thiện
+- Hỗ trợ Polymorphism (đa hình) ->  Bạn có thể dùng kiểu abstract để xử lý nhiều lớp con một cách linh hoạt
+
+- Định nghĩa hành vi chung + hành vi riêng
+Abstract class có thể chứa cả phương thức đã định nghĩa và phương thức trừu tượng.
+
